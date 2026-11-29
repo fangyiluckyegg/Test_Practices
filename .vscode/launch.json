@@ -5,6 +5,27 @@
     "version": "0.2.0",
     "configurations": [
         {
+            "type": "java",
+            "name": "Yyrm_P5718",
+            "request": "launch",
+            "mainClass": "Yyrm_P5718",
+            "projectName": "Test_Practices_4087bf9e"
+        },
+        {
+            "type": "java",
+            "name": "Yyrm_P5716",
+            "request": "launch",
+            "mainClass": "Yyrm_P5716",
+            "projectName": "Test_Practices_4087bf9e"
+        },
+        {
+            "type": "java",
+            "name": "Yyrm_B3894",
+            "request": "launch",
+            "mainClass": "Yyrm_B3894",
+            "projectName": "Test_Practices_4087bf9e"
+        },
+        {
             "name": "(gdb) 启动",
             "type": "cppdbg",
             "request": "launch",
@@ -54,7 +75,9 @@
             "pipeTransport": {
                 "debuggerPath": "/usr/bin/gdb",
                 "pipeProgram": "${env:windir}\\system32\\bash.exe",
-                "pipeArgs": ["-c"],
+                "pipeArgs": [
+                    "-c"
+                ],
                 "pipeCwd": ""
             },
             "setupCommands": [

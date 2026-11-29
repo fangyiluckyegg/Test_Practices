@@ -13,8 +13,9 @@
 输出共三行，第一行为各位数字之和，第二行为各位数字之和的平方，第三行为各位数字之和的立方。
 */
 
+//Java版本
 import java.util.Scanner;
-
+//作用：引入输入输出流库
 public class Yyrm_B3685 {
     //文件名编写标准：Java类名必须和文件名一致-Yyrm_B3685.java）
     public static void main(String args[]) {
@@ -48,6 +49,7 @@ print(sum)
 print(sum ** 2)
 print(sum ** 3) 
 */
+
 /* 
 #作用：取出字符串num的第0号位字符，再转成整数,即取百位
 > 前提：`num`是字符串类型（一般是`num = input()`读进来的）
@@ -56,7 +58,9 @@ print(sum ** 3)
 
 /*C++版本
 #include <iostream>
+//作用：引入输入输出流库
 using namespace std;
+//作用：使用标准命名空间，避免每次使用 cout、cin 时都要加 std::
 
 int main() {
     int num;

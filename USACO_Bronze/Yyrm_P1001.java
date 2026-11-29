@@ -4,8 +4,9 @@
 输出格式:输出一个整数，表示 a+b。
 */
 
+//Java版本
 import java.util.Scanner;
-
+//作用：引入输入输出流库
 public class Yyrm_P1001 {
 //文件名编写标准：Java类名必须和文件名一致-Yyrm_P1001.java）
     public static void main(String args[]) {
@@ -35,7 +36,9 @@ print(a + b)
 
 /*C++版本
 #include <iostream>
+//作用：引入输入输出流库
 using namespace std;
+//作用：使用标准命名空间，避免每次使用 cout、cin 时都要加 std::
 
 int main() {
     int a, b;
