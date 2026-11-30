@@ -1,38 +1,37 @@
 {
+    "version": "2.0.0",
     "tasks": [
         {
-            "type": "cppbuild",
-            "label": "C/C++: 编译 Yyrm_P5718",
-            "command": "C:\\Users\\user\\tools\\mingw64-ucrt\\bin\\g++.exe",
+            "label": "C/C++: cl.exe 生成活动文件",
+            "type": "shell",
+            "command": "powershell.exe",
             "args": [
-                "-fdiagnostics-color=always",
-                "-g",
-                "-fdebug-prefix-map=${workspaceFolder}\\USACO_Bronze\\Yyrm_P5718_【深基4.例2】找最小值.cpp=D:/WorkSpace/Test_Practices/USACO_Bronze/P5718.cpp",
-                "${workspaceFolder}\\USACO_Bronze\\Yyrm_P5718_【深基4.例2】找最小值.cpp",
-                "-o",
-                "${workspaceFolder}\\build\\USACO_Bronze\\Yyrm_P5718.exe"
+                "-NoProfile",
+                "-ExecutionPolicy",
+                "Bypass",
+                "-File",
+                "${workspaceFolder}\\.vscode\\build-cpp.ps1",
+                "${file}"
             ],
-            "options": { "cwd": "${workspaceFolder}" },
-            "problemMatcher": [ "$gcc" ],
-            "group": { "kind": "build", "isDefault": true },
-            "detail": "直接编译中文原文件（不改文件名），用 -fdebug-prefix-map 生成 ASCII 调试路径。"
-        },
-        {
-            "type": "cppbuild",
-            "label": "C/C++: 编译 Yyrm_B3685",
-            "command": "C:\\Users\\user\\tools\\mingw64-ucrt\\bin\\g++.exe",
-            "args": [
-                "-fdiagnostics-color=always",
-                "-g",
-                "-fdebug-prefix-map=${workspaceFolder}\\USACO_Bronze\\Yyrm_B3685_[语言月赛 202212] 计算.cpp=D:/WorkSpace/Test_Practices/USACO_Bronze/B3685.cpp",
-                "${workspaceFolder}\\USACO_Bronze\\Yyrm_B3685_[语言月赛 202212] 计算.cpp",
-                "-o",
-                "${workspaceFolder}\\build\\USACO_Bronze\\Yyrm_B3685.exe"
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$msCompile"
             ],
-            "options": { "cwd": "${workspaceFolder}" },
-            "problemMatcher": [ "$gcc" ],
-            "detail": "直接编译中文原文件（不改文件名），用 -fdebug-prefix-map 生成 ASCII 调试路径。"
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared",
+                "showReuseMessage": false,
+                "clear": true
+            },
+            "detail": "安全 MSVC 构建：由 build-cpp.ps1 编译，所有产物统一输出到 ${workspaceFolder}\\build。任务名与 cpptools 自动生成的默认标签一致，用于阻止扩展重复注入 cppbuild 任务。"
         }
-    ],
-    "version": "2.0.0"
+    ]
 }

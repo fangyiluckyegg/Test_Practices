@@ -1,3 +1,4 @@
+//C++版本
 #include <iostream>
 //作用：引入输入输出流库
 using namespace std;

@@ -7,7 +7,7 @@
 //Java版本
 import java.util.Scanner;
 //作用：引入输入输出流库
-public class Yyrm_P1001 {
+public class Yyrm01_P1001 {
 //文件名编写标准：Java类名必须和文件名一致-Yyrm_P1001.java）
     public static void main(String args[]) {
     //主函数编写标准：public static void main(String args[])
@@ -26,6 +26,7 @@ public class Yyrm_P1001 {
 a, b = map(int, input().split())
 print(a + b)
 */
+
 /* 
 作用：读取一行输入，按空格分割，转成两个整数，分别赋值给a和b
 - `input()`：读取一行键盘输入（读到回车为止）

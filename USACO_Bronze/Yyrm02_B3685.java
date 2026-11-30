@@ -16,7 +16,7 @@
 //Java版本
 import java.util.Scanner;
 //作用：引入输入输出流库
-public class Yyrm_B3685 {
+public class Yyrm02_B3685 {
     //文件名编写标准：Java类名必须和文件名一致-Yyrm_B3685.java）
     public static void main(String args[]) {
         Scanner cin = new Scanner(System.in);

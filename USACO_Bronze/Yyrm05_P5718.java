@@ -25,7 +25,7 @@
 //Java版本
 import java.util.Scanner;
 //作用：引入输入输出流库
-public class Yyrm_P5718 {
+public class Yyrm05_P5718 {
 //文件名编写标准：Java类名必须和文件名一致-Yyrm_P5718.java）
     public static void main(String[] args) {
     //主函数编写标准：public static void main(String args[])

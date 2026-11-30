@@ -18,7 +18,7 @@ Aya 想知道以下两个问题的答案：
 //Java版本
 import java.util.Scanner;
 //作用：引入输入输出流库
-public class Yyrm_B3894 {
+public class Yyrm04_B3894 {
     //文件名编写标准：Java类名必须和文件名一致-Yyrm_B3894.java）
     public static void main(String args[]) {
         Scanner cin = new Scanner(System.in);
